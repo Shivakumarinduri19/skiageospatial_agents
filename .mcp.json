@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "geospatial-ai-agent": {
+      "command": "D:\\GEOSPATIAL_AI_AGENT\\venv\\Scripts\\python.exe",
+      "args": [
+        "D:\\GEOSPATIAL_AI_AGENT\\agent\\mcp_server.py"
+      ],
+      "env": {
+        "PYTHONPATH": "D:\\GEOSPATIAL_AI_AGENT"
+      }
+    }
+  }
+}

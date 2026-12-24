@@ -1,0 +1,29 @@
+# Core Web UI & Mapping
+streamlit==1.68.0
+streamlit-folium==0.28.1
+folium==1.0.0
+matplotlib==3.11.2
+Pillow==13.0.0
+
+# Geospatial Raster, Vector & Network Analysis
+numpy==2.5.5
+pandas==3.1.2
+rasterio==1.5.2
+geopandas==1.2.1
+shapely==2.2.0
+pyogrio==0.13.0
+osmnx==2.2.0
+networkx==3.7
+
+# Cloud Earth Observation & Local LLM
+earthengine-api==1.7.57
+ollama==0.6.5
+requests==2.34.2
+truststore==0.10.5
+
+# QGIS Local API Bridge
+starlette==1.11.2
+uvicorn==0.58.0
+
+# Benchmarks (Optional)
+# rouge-score==0.1.2

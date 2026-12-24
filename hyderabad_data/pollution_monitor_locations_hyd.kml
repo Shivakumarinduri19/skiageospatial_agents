@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>TSPCB_AQI_Site names and location details As on 1st November 2023.kml</name>
+	<Schema name="TSPCB_AQI_Site names and location details As on 1st November 2023" id="S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+		<SimpleField type="string" name="Site_Name"><displayName>&lt;b&gt;Site Name&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="Pollution_Board"><displayName>&lt;b&gt;Pollution Board&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="City"><displayName>&lt;b&gt;City&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="double" name="Latitude"><displayName>&lt;b&gt;Latitude&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="double" name="Longitude"><displayName>&lt;b&gt;Longitude&lt;/b&gt;</displayName>
+</SimpleField>
+	</Schema>
+	<Style id="hlightPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle_highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>Site Name</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/Site_Name]</td></tr>
+  <tr><td><b>Pollution Board</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/Pollution_Board]</td></tr>
+  <tr><td><b>City</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/City]</td></tr>
+  <tr><td><b>Latitude</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/Latitude]</td></tr>
+  <tr><td><b>Longitude</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/Longitude]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>Site Name</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/Site_Name]</td></tr>
+  <tr><td><b>Pollution Board</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/Pollution_Board]</td></tr>
+  <tr><td><b>City</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/City]</td></tr>
+  <tr><td><b>Latitude</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/Latitude]</td></tr>
+  <tr><td><b>Longitude</b></td><td>$[TSPCB_AQI_Site names and location details As on 1st November 2023/Longitude]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="pointStyleMap">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="layer 0">
+		<name>TSPCB_AQI_Site names and location details As on 1st November 2023</name>
+		<open>1</open>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">ECIL Kapra</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.4704</SimpleData>
+					<SimpleData name="Longitude">78.5669</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.56689399999998,17.47035799999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Nacharam IALA</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.4293</SimpleData>
+					<SimpleData name="Longitude">78.5693</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.56929700000001,17.42934800000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Louis Braille Malakpet</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.3721</SimpleData>
+					<SimpleData name="Longitude">78.5087</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.50866000000002,17.37207299999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Khairthabad RTO office</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.4171</SimpleData>
+					<SimpleData name="Longitude">78.4575</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.45747499999997,17.417116,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Kompally</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.5449</SimpleData>
+					<SimpleData name="Longitude">78.487</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<gx:balloonVisibility>1</gx:balloonVisibility>
+			<Point>
+				<coordinates>78.48700100000003,17.54486600000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Kokapet Community Hall</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.3936</SimpleData>
+					<SimpleData name="Longitude">78.3392</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.339247,17.39356300000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Symphony Park RC Puram</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.5286</SimpleData>
+					<SimpleData name="Longitude">78.2862</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.28622499999999,17.52855199999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">IIT Hyderabad</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.5857</SimpleData>
+					<SimpleData name="Longitude">78.1262</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.12622499999998,17.58566999999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">IDA Pashamylaram</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.5275</SimpleData>
+					<SimpleData name="Longitude">78.1768</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.17680699999998,17.52746500000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Bollaram Industrial Area</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.5409</SimpleData>
+					<SimpleData name="Longitude">78.3585</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.35852799999999,17.54089099999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">ICRISAT Patancheru</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.5144</SimpleData>
+					<SimpleData name="Longitude">78.2746</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.27461099999999,17.51442299999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Hyderabad Central University (HCU)</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.4601</SimpleData>
+					<SimpleData name="Longitude">78.3344</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.334361,17.460103,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">Sanathnagar</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.4571</SimpleData>
+					<SimpleData name="Longitude">78.4435</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.44349299999998,17.45712099999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_TSPCB_AQI_Site_names_and_location_details_As_on_1st_November_2023_SSSDD">
+					<SimpleData name="Site_Name">ZOO Park</SimpleData>
+					<SimpleData name="Pollution_Board">TSPCB</SimpleData>
+					<SimpleData name="City">Hyderabad</SimpleData>
+					<SimpleData name="Latitude">17.3497</SimpleData>
+					<SimpleData name="Longitude">78.4514</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.45143699999998,17.34969400000001,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

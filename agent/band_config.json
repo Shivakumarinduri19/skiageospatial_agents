@@ -1,0 +1,6 @@
+{
+    "GREEN": "BAND2.tif",
+    "RED": "BAND3.tif",
+    "NIR": "BAND4.tif",
+    "SWIR": "BAND5.tif"
+}

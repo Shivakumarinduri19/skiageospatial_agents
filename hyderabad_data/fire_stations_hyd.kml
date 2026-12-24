@@ -1,0 +1,810 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>Hyderabad Fire Stations</name>
+	<visibility>0</visibility>
+	<Schema name="Hyd-fire-stations" id="S_Hyd_fire_stations_SSSSDDS">
+		<SimpleField type="string" name="Wardno_Name"><displayName>&lt;b&gt;Wardno Name&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="Circleno_Name"><displayName>&lt;b&gt;Circleno Name&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="Zone"><displayName>&lt;b&gt;Zone&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="Address"><displayName>&lt;b&gt;Address&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="double" name="Latitude"><displayName>&lt;b&gt;Latitude&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="double" name="Longitude"><displayName>&lt;b&gt;Longitude&lt;/b&gt;</displayName>
+</SimpleField>
+		<SimpleField type="string" name="Category"><displayName>&lt;b&gt;Category&lt;/b&gt;</displayName>
+</SimpleField>
+	</Schema>
+	<Style id="hlightPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle_highlight.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>Wardno Name</b></td><td>$[Hyd-fire-stations/Wardno_Name]</td></tr>
+  <tr><td><b>Circleno Name</b></td><td>$[Hyd-fire-stations/Circleno_Name]</td></tr>
+  <tr><td><b>Zone</b></td><td>$[Hyd-fire-stations/Zone]</td></tr>
+  <tr><td><b>Address</b></td><td>$[Hyd-fire-stations/Address]</td></tr>
+  <tr><td><b>Latitude</b></td><td>$[Hyd-fire-stations/Latitude]</td></tr>
+  <tr><td><b>Longitude</b></td><td>$[Hyd-fire-stations/Longitude]</td></tr>
+  <tr><td><b>Category</b></td><td>$[Hyd-fire-stations/Category]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+	</Style>
+	<Style id="normPointStyle">
+		<IconStyle>
+			<Icon>
+				<href>http://maps.google.com/mapfiles/kml/shapes/placemark_circle.png</href>
+			</Icon>
+		</IconStyle>
+		<BalloonStyle>
+			<text><![CDATA[<table border="0">
+  <tr><td><b>Wardno Name</b></td><td>$[Hyd-fire-stations/Wardno_Name]</td></tr>
+  <tr><td><b>Circleno Name</b></td><td>$[Hyd-fire-stations/Circleno_Name]</td></tr>
+  <tr><td><b>Zone</b></td><td>$[Hyd-fire-stations/Zone]</td></tr>
+  <tr><td><b>Address</b></td><td>$[Hyd-fire-stations/Address]</td></tr>
+  <tr><td><b>Latitude</b></td><td>$[Hyd-fire-stations/Latitude]</td></tr>
+  <tr><td><b>Longitude</b></td><td>$[Hyd-fire-stations/Longitude]</td></tr>
+  <tr><td><b>Category</b></td><td>$[Hyd-fire-stations/Category]</td></tr>
+</table>
+]]></text>
+		</BalloonStyle>
+	</Style>
+	<StyleMap id="pointStyleMap">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#normPointStyle</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#hlightPointStyle</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Folder id="layer 0">
+		<name>Hyd-fire-stations</name>
+		<visibility>0</visibility>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">100-SANATH NAGAR</SimpleData>
+					<SimpleData name="Circleno_Name">17-KHAIRATABAD</SimpleData>
+					<SimpleData name="Zone">17-KHAIRATABAD</SimpleData>
+					<SimpleData name="Address">SANATHNAGAR</SimpleData>
+					<SimpleData name="Latitude">17.4566</SimpleData>
+					<SimpleData name="Longitude">78.4398</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.43980090000004,17.45659610000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">104-KONDAPUR</SimpleData>
+					<SimpleData name="Circleno_Name">20-SERILINGAMPALLY</SimpleData>
+					<SimpleData name="Zone">20-SERILINGAMPALLY</SimpleData>
+					<SimpleData name="Address">MADHAPUR</SimpleData>
+					<SimpleData name="Latitude">17.4493</SimpleData>
+					<SimpleData name="Longitude">78.375</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.3749978,17.44931940000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">105-GACHIBOWLI</SimpleData>
+					<SimpleData name="Circleno_Name">20-SERILINGAMPALLY</SimpleData>
+					<SimpleData name="Zone">20-SERILINGAMPALLY</SimpleData>
+					<SimpleData name="Address">STATE TRAINING INSTITUTE</SimpleData>
+					<SimpleData name="Latitude">17.4297</SimpleData>
+					<SimpleData name="Longitude">78.3102</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.31018189999998,17.42967260000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">114-KPHB COLONY</SimpleData>
+					<SimpleData name="Circleno_Name">23-MOOSAPET</SimpleData>
+					<SimpleData name="Zone">23-MOOSAPET</SimpleData>
+					<SimpleData name="Address">KUKATPALLY</SimpleData>
+					<SimpleData name="Latitude">17.4921</SimpleData>
+					<SimpleData name="Longitude">78.3918</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.39177599999998,17.49210999999999,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">13-HAYATHNAGAR</SimpleData>
+					<SimpleData name="Circleno_Name">3-HAYATHNAGAR</SimpleData>
+					<SimpleData name="Zone">3-HAYATHNAGAR</SimpleData>
+					<SimpleData name="Address">HAYATNAGAR</SimpleData>
+					<SimpleData name="Latitude">17.3282</SimpleData>
+					<SimpleData name="Longitude">78.5911</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.59113860000004,17.32824740000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">130-SUBHASH NAGAR</SimpleData>
+					<SimpleData name="Circleno_Name">25-QUTUBULLAPUR</SimpleData>
+					<SimpleData name="Zone">25-QUTUBULLAPUR</SimpleData>
+					<SimpleData name="Address">JEEDIMETLA</SimpleData>
+					<SimpleData name="Latitude">17.5288</SimpleData>
+					<SimpleData name="Longitude">78.4392</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.43917770000003,17.52877069999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">140-MALKAJGIRI</SimpleData>
+					<SimpleData name="Circleno_Name">28-MALKAJGIRI</SimpleData>
+					<SimpleData name="Zone">28-MALKAJGIRI</SimpleData>
+					<SimpleData name="Address">MALKAJGIRI</SimpleData>
+					<SimpleData name="Latitude">17.4512</SimpleData>
+					<SimpleData name="Longitude">78.5354</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.5354325,17.45124680000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">149-BEGUMPET</SimpleData>
+					<SimpleData name="Circleno_Name">30-BEGUMPET</SimpleData>
+					<SimpleData name="Zone">30-BEGUMPET</SimpleData>
+					<SimpleData name="Address">SECUNDERABAD</SimpleData>
+					<SimpleData name="Latitude">17.4428</SimpleData>
+					<SimpleData name="Longitude">78.488</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.4880261,17.44284160000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">27-AKBERBAGH</SimpleData>
+					<SimpleData name="Circleno_Name">6-MALAKPET</SimpleData>
+					<SimpleData name="Zone">6-MALAKPET</SimpleData>
+					<SimpleData name="Address">MALAKPET</SimpleData>
+					<SimpleData name="Latitude">17.3684</SimpleData>
+					<SimpleData name="Longitude">78.5019</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.5019477,17.36843010000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">30-DABEERPURA</SimpleData>
+					<SimpleData name="Circleno_Name">6-MALAKPET</SimpleData>
+					<SimpleData name="Zone">6-MALAKPET</SimpleData>
+					<SimpleData name="Address">SALARJUNG MUSEUM</SimpleData>
+					<SimpleData name="Latitude">17.3716</SimpleData>
+					<SimpleData name="Longitude">78.4798</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.47983620000002,17.37157910000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">33-MOGHALPURA</SimpleData>
+					<SimpleData name="Circleno_Name">9-CHARMINAR</SimpleData>
+					<SimpleData name="Zone">9-CHARMINAR</SimpleData>
+					<SimpleData name="Address">MOGHALPURA</SimpleData>
+					<SimpleData name="Latitude">17.3596</SimpleData>
+					<SimpleData name="Longitude">78.4767</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.4767231,17.3595747,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">49-GANSIBAZAR</SimpleData>
+					<SimpleData name="Circleno_Name">9-CHARMINAR</SimpleData>
+					<SimpleData name="Zone">9-CHARMINAR</SimpleData>
+					<SimpleData name="Address">HIGH COURT</SimpleData>
+					<SimpleData name="Latitude">17.3698</SimpleData>
+					<SimpleData name="Longitude">78.4724</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.4723808,17.3698033,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">5-MALLAPUR</SimpleData>
+					<SimpleData name="Circleno_Name">1-KAPRA</SimpleData>
+					<SimpleData name="Zone">1-KAPRA</SimpleData>
+					<SimpleData name="Address">MOULAALI</SimpleData>
+					<SimpleData name="Latitude">17.4388</SimpleData>
+					<SimpleData name="Longitude">78.5581</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.55814570000001,17.43875709999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">50-BEGUMBAZAR</SimpleData>
+					<SimpleData name="Circleno_Name">14-GOSHAMAHAL</SimpleData>
+					<SimpleData name="Zone">14-GOSHAMAHAL</SimpleData>
+					<SimpleData name="Address">GOWLIGUDA</SimpleData>
+					<SimpleData name="Latitude">17.3796</SimpleData>
+					<SimpleData name="Longitude">78.4791</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.4790509,17.3796084,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">54-JAHANUMA</SimpleData>
+					<SimpleData name="Circleno_Name">10-FALAKNUMA</SimpleData>
+					<SimpleData name="Zone">10-FALAKNUMA</SimpleData>
+					<SimpleData name="Address">CHANDULAL BARADARI</SimpleData>
+					<SimpleData name="Latitude">17.3532</SimpleData>
+					<SimpleData name="Longitude">78.4592</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.45923270000004,17.3531882,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">60-RAJENDRANAGAR</SimpleData>
+					<SimpleData name="Circleno_Name">11-RAJENDRANAGAR</SimpleData>
+					<SimpleData name="Zone">11-RAJENDRANAGAR</SimpleData>
+					<SimpleData name="Address">RAJENDRA NAGAR (O/P)</SimpleData>
+					<SimpleData name="Latitude">17.3572</SimpleData>
+					<SimpleData name="Longitude">78.4253</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.42528060000002,17.35719140000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">67-GOLKONDA</SimpleData>
+					<SimpleData name="Circleno_Name">13-KARWAN</SimpleData>
+					<SimpleData name="Zone">13-KARWAN</SimpleData>
+					<SimpleData name="Address">LANGER HOUSE</SimpleData>
+					<SimpleData name="Latitude">17.3769</SimpleData>
+					<SimpleData name="Longitude">78.4221</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.42211500000002,17.37686189999998,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">78-GUNFOUNDRY</SimpleData>
+					<SimpleData name="Circleno_Name">14-GOSHAMAHAL</SimpleData>
+					<SimpleData name="Zone">14-GOSHAMAHAL</SimpleData>
+					<SimpleData name="Address">SECRETARIAT</SimpleData>
+					<SimpleData name="Latitude">17.4087</SimpleData>
+					<SimpleData name="Longitude">78.4713</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.47129050000002,17.40869420000002,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">78-GUNFOUNDRY</SimpleData>
+					<SimpleData name="Circleno_Name">14-GOSHAMAHAL</SimpleData>
+					<SimpleData name="Zone">14-GOSHAMAHAL</SimpleData>
+					<SimpleData name="Address">ASSEMBLY</SimpleData>
+					<SimpleData name="Latitude">17.4018</SimpleData>
+					<SimpleData name="Longitude">78.4679</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.46789069999998,17.40180520000001,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">85-ADIKMET</SimpleData>
+					<SimpleData name="Circleno_Name">15-MUSHEERABAD</SimpleData>
+					<SimpleData name="Zone">15-MUSHEERABAD</SimpleData>
+					<SimpleData name="Address">MUSHEERABAD</SimpleData>
+					<SimpleData name="Latitude">17.4081</SimpleData>
+					<SimpleData name="Longitude">78.5007</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.50073689999998,17.4080684,0</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark>
+			<visibility>0</visibility>
+			<styleUrl>#pointStyleMap</styleUrl>
+			<Style id="inline">
+				<IconStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+					</Icon>
+				</IconStyle>
+				<LineStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</LineStyle>
+				<PolyStyle>
+					<color>ffe7ebef</color>
+					<colorMode>normal</colorMode>
+				</PolyStyle>
+			</Style>
+			<ExtendedData>
+				<SchemaData schemaUrl="#S_Hyd_fire_stations_SSSSDDS">
+					<SimpleData name="Wardno_Name">95-JUBILEE HILLS</SimpleData>
+					<SimpleData name="Circleno_Name">18-JUBILEE HILLS</SimpleData>
+					<SimpleData name="Zone">18-JUBILEE HILLS</SimpleData>
+					<SimpleData name="Address">FILM NAGAR</SimpleData>
+					<SimpleData name="Latitude">17.4127</SimpleData>
+					<SimpleData name="Longitude">78.4089</SimpleData>
+					<SimpleData name="Category">FIRE STATIONS</SimpleData>
+				</SchemaData>
+			</ExtendedData>
+			<Point>
+				<coordinates>78.40891069999996,17.41269339999998,0</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

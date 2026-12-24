@@ -1,0 +1,51 @@
+# ==========================================
+# Python & Virtual Environment
+# ==========================================
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# ==========================================
+# Secrets, Keys & Local Configs (DO NOT COMMIT)
+# ==========================================
+agent/ee-*.json
+agent/*service*account*.json
+agent/*credentials*.json
+agent/gee_config.json
+.env
+.env.*
+*.pem
+*.key
+
+# ==========================================
+# Generated Outputs, Logs & Runtime State
+# ==========================================
+outputs/
+*.db
+*.sqlite
+*.sqlite3
+_tmp_*
+*.log
+data/vectors/qgis_active_aoi.geojson
+
+# ==========================================
+# Large Local Datasets & External Benchmarks
+# ==========================================
+data/*.tif
+data/*.tiff
+shapefiles/
+benchmarks/geospatial-reasoning-benchmarks/
+OpenEarthAgent-main/
+
+# ==========================================
+# IDE / OS Files
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

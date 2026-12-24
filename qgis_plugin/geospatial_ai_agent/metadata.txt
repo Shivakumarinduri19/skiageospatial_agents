@@ -1,0 +1,14 @@
+[general]
+name=Geospatial AI Agent
+qgisMinimumVersion=3.28
+qgisMaximumVersion=4.99
+description=Connect QGIS directly to your local 8-Agent Geospatial AI platform (Planning, Geo/GEE, Dynamic World LULC, AlphaEarth Foundations, Open Buildings, Climate/Terrain, Critic & Visual Reasoning).
+version=1.1.0
+author=GeoSpatial AI Agent
+email=local@geospatial-ai.local
+about=Runs natural-language geospatial workflows (NDVI, 9 spectral indices, Dynamic World LULC, AlphaEarth embedding change/clustering, Open Buildings temporal growth, OSM routing, India & global AOIs, and local vision reasoning) via your local API server and auto-loads styled layers onto the QGIS map canvas.
+category=Raster
+icon=icon.svg
+experimental=False
+deprecated=False
+hasProcessingProvider=no
